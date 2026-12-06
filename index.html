@@ -246,6 +246,9 @@
   .logo:hover, .logo:focus-visible { transform: scale(1.07); box-shadow: 0 0 0 2px var(--glow); outline: none; }
   .top-link { display: block; width: 48px; margin: 0 auto; border-radius: 12px; }
   .top-link:focus-visible { outline: 2px solid var(--glow); outline-offset: 3px; }
+  /* "Idiomas y disponibilidad": título largo en columna estrecha */
+  #idiomas h2 { font-size: clamp(2rem, 7vw, 2.6rem); overflow-wrap: break-word; }
+  @media (min-width: 820px) { #idiomas h2 { font-size: clamp(1.9rem, calc((100vw - 88px) / 21), 2.6rem); } }
   .foot-logo { display: block; width: 48px; height: 48px; margin: 0 auto 16px; border-radius: 12px; }
 </style>
 
